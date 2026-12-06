@@ -1,0 +1,15 @@
+{
+  "runtime": {
+    "version": "LuaJIT"
+  },
+  "diagnostics": {
+    "globals": ["hl"]
+  },
+  "workspace": {
+    "checkThirdParty": false,
+    "library": []
+  },
+  "telemetry": {
+    "enable": false
+  }
+}

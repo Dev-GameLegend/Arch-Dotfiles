@@ -1,0 +1,34 @@
+[
+  {
+    "context": "VimControl && vim_mode == normal",
+    "bindings": {
+      "space f f": "file_finder::Toggle",
+      "space f g": "pane::DeploySearch",
+      "space f b": "tab_switcher::Toggle",
+      "space f r": "projects::OpenRecent",
+      "space e": "project_panel::ToggleFocus",
+      "space g g": "git_panel::ToggleFocus",
+      "space g b": "git::Branch",
+      "space c a": "editor::ToggleCodeActions",
+      "space r n": "editor::Rename",
+      "space F": "editor::Format",
+      "space t": "terminal_panel::ToggleFocus",
+      "space q l": "diagnostics::Deploy",
+      "space ?": "command_palette::Toggle",
+      "space d b": "editor::ToggleBreakpoint",
+      "space d s": "debugger::Start"
+    }
+  },
+  {
+    "context": "Editor && vim_mode == insert && !menu",
+    "bindings": {
+      "j k": "vim::NormalBefore"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-\\": "terminal_panel::ToggleFocus"
+    }
+  }
+]

@@ -1,0 +1,28 @@
+[mgr]
+prepend_keymap = [
+  # Direct keys
+  { on = "X",     run = 'shell --block -- ouch decompress "$@"', desc = "Extract archive" },
+  { on = "C",     run = 'shell --block --interactive -- ouch compress "$@" archive.zip', desc = "Compress to zip" },
+  { on = "<C-n>", run = 'shell --block -- nvim "$0"', desc = "Open in Neovim" },
+
+  # Cheat-sheet menu: press ? then a key (popup shows all options)
+  { on = ["?", "c"], run = "yank",                       desc = "Copy" },
+  { on = ["?", "x"], run = "yank --cut",                 desc = "Cut" },
+  { on = ["?", "p"], run = "paste",                      desc = "Paste" },
+  { on = ["?", "s"], run = "toggle",                     desc = "Select / unselect file" },
+  { on = ["?", "A"], run = "toggle_all --state=on",      desc = "Select all" },
+  { on = ["?", "r"], run = "rename --cursor=before_ext", desc = "Rename" },
+  { on = ["?", "a"], run = "create",                     desc = "New file (end with / for folder)" },
+  { on = ["?", "d"], run = "remove",                     desc = "Delete (trash)" },
+  { on = ["?", "u"], run = 'shell --block -- ouch decompress "$@"', desc = "Unzip / extract" },
+  { on = ["?", "z"], run = 'shell --block --interactive -- ouch compress "$@" archive.zip', desc = "Zip / compress" },
+  { on = ["?", "h"], run = "hidden toggle",              desc = "Show / hide dotfiles" },
+
+  # Go-to menu: press g, then a key
+  { on = ["g", "p"], run = "cd ~/Pictures",              desc = "Go to Pictures" },
+  { on = ["g", "w"], run = "cd ~/Pictures/walls",        desc = "Go to walls" },
+  { on = ["g", "m"], run = "cd ~/Storage/My-works",      desc = "Go to My-works" },
+  { on = ["g", "n"], run = "cd ~/.config/nvim",          desc = "Go to nvim config" },
+  { on = ["g", "y"], run = "cd ~/.config/yazi",          desc = "Go to yazi config" },
+  { on = ["g", "k"], run = "cd ~/.config/hypr",          desc = "Go to hypr config" },
+]

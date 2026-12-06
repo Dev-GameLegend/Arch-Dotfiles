@@ -1,0 +1,15 @@
+return {
+  bg0 = "rgba(303446ff)",
+  bg1 = "rgba(414559ff)",
+  bg2 = "rgba(51576dff)",
+  bg3 = "rgba(626880ff)",
+  fg = "rgba(c6d0f5ff)",
+  gray = "rgba(737994ff)",
+  red = "rgba(e78284ff)",
+  orange = "rgba(ef9f76ff)",
+  yellow = "rgba(e5c890ff)",
+  green = "rgba(a6d189ff)",
+  cyan = "rgba(81c8beff)",
+  blue = "rgba(8caaeeff)",
+  purple = "rgba(ca9ee6ff)",
+}

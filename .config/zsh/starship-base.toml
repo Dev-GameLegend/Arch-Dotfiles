@@ -1,0 +1,87 @@
+# =========================================================
+# Starship Prompt Config
+# =========================================================
+
+# Colors come from the theme switcher: apply-theme.sh appends [palettes.switcher]
+# (t_blue, t_cyan, ...) to this file and writes the result to starship.toml.
+palette = "switcher"
+
+add_newline = true
+
+# Layout: top line = os + directory, bottom line = arrow
+format = """
+$os$directory
+$character
+"""
+
+# ---------------------------------------------------------
+# Username (disabled completely)
+# ---------------------------------------------------------
+[username]
+disabled = true
+
+# ---------------------------------------------------------
+# Hostname (disabled — not requested, keeping prompt clean)
+# ---------------------------------------------------------
+[hostname]
+disabled = true
+
+# ---------------------------------------------------------
+# OS icon + name (Arch logo + "arch")
+# ---------------------------------------------------------
+[os]
+disabled = false
+format = "[$symbol Arch ](bold t_blue)"
+
+[os.symbols]
+Arch = " 󰣇"
+
+# ---------------------------------------------------------
+# Directory (home icon + current folder)
+# ---------------------------------------------------------
+[directory]
+disabled = false
+format = "[$path]($style) "
+style = "bold t_cyan"
+home_symbol = ""
+truncation_length = 1
+truncate_to_repo = false
+
+# ---------------------------------------------------------
+# Prompt character (bottom line arrow only)
+# ---------------------------------------------------------
+[character]
+format = "$symbol "
+success_symbol = "[ >](bold t_green)"
+error_symbol = "[ >](bold t_red)"
+vimcmd_symbol = "[ >](bold t_yellow)"
+
+# ---------------------------------------------------------
+# Everything else disabled to keep prompt minimal
+# ---------------------------------------------------------
+[git_branch]
+disabled = true
+
+[git_status]
+disabled = true
+
+[package]
+disabled = true
+
+[nodejs]
+disabled = true
+
+[python]
+disabled = true
+
+[rust]
+disabled = true
+
+[golang]
+disabled = true
+
+[cmd_duration]
+disabled = true
+
+[battery]
+disabled = true

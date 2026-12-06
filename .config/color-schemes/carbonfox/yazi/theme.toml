@@ -1,0 +1,24 @@
+[mgr]
+cwd = { fg = "#33b1ff" }
+hovered = { fg = "#161616", bg = "#78a9ff" }
+preview_hovered = { underline = true }
+tab_active = { fg = "#161616", bg = "#78a9ff" }
+tab_inactive = { fg = "#f2f4f8", bg = "#353535" }
+border_style = { fg = "#7b7c7e" }
+
+[status]
+separator_style = { fg = "#353535", bg = "#353535" }
+mode_normal = { fg = "#161616", bg = "#78a9ff", bold = true }
+mode_select = { fg = "#161616", bg = "#25be6a", bold = true }
+mode_unset = { fg = "#161616", bg = "#ee5396", bold = true }
+
+[filetype]
+rules = [
+  { url = "*", is = "link", fg = "#33b1ff" },
+  { url = "*", is = "exec", fg = "#25be6a" },
+  { mime = "image/*", fg = "#f1c21b" },
+  { mime = "video/*", fg = "#ff832b" },
+  { mime = "audio/*", fg = "#be95ff" },
+  { mime = "application/zip", fg = "#ee5396" },
+  { url = "*/", fg = "#78a9ff" },
+]

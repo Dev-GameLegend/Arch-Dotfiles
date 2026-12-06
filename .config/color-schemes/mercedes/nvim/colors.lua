@@ -1,0 +1,15 @@
+return {
+  bg0 = "#0b0b0b",
+  bg1 = "#151818",
+  bg2 = "#40474b",
+  bg3 = "#565f64",
+  fg = "#e0e0e0",
+  gray = "#8a9494",
+  red = "#e10600",
+  orange = "#ff8700",
+  yellow = "#f5c542",
+  green = "#00d2be",
+  cyan = "#c8ccce",
+  blue = "#00a19c",
+  purple = "#9d7cd8",
+}

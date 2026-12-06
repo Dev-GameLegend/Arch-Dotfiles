@@ -1,0 +1,8 @@
+.config/zsh/plugins/
+*history*
+*.log
+*.env
+.env*
+node_modules/
+__pycache__/
+*.swp

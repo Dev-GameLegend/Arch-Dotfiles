@@ -1,0 +1,89 @@
+// ~/.config/zed/settings.json
+// Mirrors the editor feel of your nvim options.lua + lsp.lua/formatting.lua,
+// scoped to C/C++ and Python.
+{
+  "theme": "Tokyo Night",
+  "vim_mode": true,
+  "relative_line_numbers": true,
+  "cursor_blink": false,
+  "cursor_shape": "block",
+  "tab_size": 4,
+  "hard_tabs": false,
+  "soft_wrap": "none",
+  "show_whitespaces": "selection",
+  "vertical_scroll_margin": 8,
+  "format_on_save": "on",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "autosave": "off",
+
+  "gutter": {
+    "line_numbers": true,
+    "folds": true
+  },
+
+  "git": {
+    "git_gutter": "tracked_files",
+    "inline_blame": { "enabled": false }
+  },
+
+  "terminal": {
+    "dock": "bottom",
+    "default_height": 320
+  },
+
+  "project_panel": {
+    "dock": "left",
+    "default_width": 260
+  },
+
+  "languages": {
+    "Python": {
+      "code_actions_on_format": { "source.organizeImports.ruff": true },
+     "formatter": { "language_server": { "name": "ruff" } }
+    },
+    "C++": {
+      "tab_size": 4,
+      "format_on_save": "on"
+    },
+    "C": {
+      "tab_size": 4,
+      "format_on_save": "on"
+    }
+  },
+
+  "lsp": {
+    "clangd": {
+      "binary": {
+        "arguments": [
+          "--background-index",
+          "--clang-tidy",
+          "--header-insertion=iwyu"
+        ]
+      }
+    },
+    "basedpyright": {
+      "settings": {
+        "python": {
+          "analysis": {
+            "typeCheckingMode": "basic",
+            "autoSearchPaths": true,
+            "useLibraryCodeForTypes": true
+          }
+        }
+      }
+    }
+  },
+
+  "vim": {
+    "cursor_shape": { "normal": "block", "insert": "bar" },
+    "use_system_clipboard": "on_yank",
+    "use_smartcase_find": true,
+    "highlight_on_yank_duration": 150
+  },
+
+
+  "file_types": {
+    "JSONC": ["**/my-setup/my-zed/*.json"]
+  }
+}
