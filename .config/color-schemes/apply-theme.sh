@@ -30,11 +30,6 @@ if [ -f "$CFG/zsh/starship-base.toml" ]; then
   cat "$CFG/zsh/starship-base.toml" "$src/zsh/starship-palette.toml" > "$CFG/zsh/starship.toml"
   log "zsh -> $CFG/zsh/starship.toml"
 fi
-# Discord (Vencord / Vesktop): system24 design + generated colors, hot-reloaded by Vencord.
-# Whichever settings dir exists gets the file; add your own path here if it differs.
-for d in "$CFG/Vencord/settings" "$CFG/vesktop/settings"; do
-  [ -d "$d" ] && apply discord quickCss.css "$d/quickCss.css"
-done
 # Neovim reads $DIR/current and $DIR/<theme>/nvim/colors.lua itself (no copy needed).
 
 echo "$theme" > "$DIR/current"

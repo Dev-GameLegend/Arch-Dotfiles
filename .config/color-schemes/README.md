@@ -16,7 +16,6 @@ Palette-driven theme switcher. One palette per theme in `palettes/<name>.sh`;
 | Zed (select the "Switcher" theme once) | zed/themes/switcher.json |
 | zsh (fzf, autosuggest, syntax highlight) | zsh/colors.zsh |
 | Starship (needs zsh/starship-base.toml, palette = "switcher") | zsh/starship.toml |
-| Discord (Vencord/Vesktop) | Vencord/settings/quickCss.css or vesktop/settings/quickCss.css |
 | Neovim (reads this folder directly) | color-schemes/current + <theme>/nvim/colors.lua |
 
 ## New machine
