@@ -1,0 +1,19 @@
+$1                 -`
+$1                .o+`
+$1               `ooo/
+$1              `+oooo:
+$1             `+oooooo:
+$1             -+oooooo+:
+$1           `/:-:++oooo+:
+$1          `/++++/+++++++:
+$1         `/++++++++++++++:
+$1        `/---Game Master--\`
+$1       ./ooosssso++osssssso+`
+$1      .oossssso-````/ossssss+`
+$1     -osssssso.      :ssssssso.
+$2    :osssssss/        osssso+++.
+$2   /ossssssss/        +ssssooo/-
+$2 `/ossssso+/:-        -:/+osssso+-
+$2`+sso+:-`                 `.-/+oso:
+$1`++:.                           `-/+/
+$1.`                                 `/
